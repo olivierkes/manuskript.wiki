@@ -3,8 +3,9 @@
 
 Done:
 
-- New file format: open and plain text
-- Markdown support, with basic highlighting
+- **New file format:** open and plain text
+- **Markdown support** with basic highlighting
+- **Windows mode:** simple or fiction
 - Roadmap
 - Fix some bugs
 
