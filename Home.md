@@ -6,6 +6,7 @@ Done:
 - **New file format:** open and plain text
 - **Markdown support** with basic highlighting
 - **Windows mode:** simple or fiction
+- Adds GUI settings to change translation
 - Roadmap
 - Fix several bugs
 
