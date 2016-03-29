@@ -13,7 +13,6 @@ Done:
 To do:
 
 - New file format: convert from html when loading from old file format
-- New file format: GUI option to choose between zip or not
 - Markdown support: formatting
 - Simplification: removal of html, txt2tags and plain text format
 - Better changelog?
