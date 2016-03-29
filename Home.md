@@ -3,7 +3,7 @@
 
 Done:
 
-- **New file format:** open and plain text
+- **New file format:** open and plain text, or zipped in one file
 - **Markdown support** with basic highlighting
 - **Windows mode:** simple or fiction
 - Adds GUI settings to change translation
