@@ -21,6 +21,7 @@ TODO before release:
 - Export using multimarkdown
 - Custom icon for folder
 - Research folder, with other file types (pdf, images, ...). By drag'n'drop.
+- About window (with manuskript, python and pyqt version, etc.)
 - ...
 
 ## In the near future
