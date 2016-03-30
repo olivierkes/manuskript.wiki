@@ -11,15 +11,22 @@ Done:
 - Roadmap
 - Fix several bugs
 
+TODO before release:
+
+- Packages (windows, linux)
+- Update README.md
+
 ## 0.4.0
 
+- Export using multimarkdown
 - Custom icon for folder
 - Research folder, with other file types (pdf, images, ...). By drag'n'drop.
+- ...
 
-## Sometime
+## In the near future
 
-- Better MD syntax highlighter
+- Better markdown syntax highlighter
+- Markdown formatting
 - Add colour to plots (and use them in story line)
 - Collaborative editing: file locks, read-only, (un)shared settings
 - Tool: recursive rename (with simple custom syntax like `"Part {n} > Chapter {n} > scene {n}"`)
-- Markdown support: formatting
