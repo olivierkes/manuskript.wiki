@@ -14,7 +14,6 @@ Done:
 TODO before release:
 
 - Packages (windows, linux)
-- Update README.md
 
 ## 0.4.0
 
