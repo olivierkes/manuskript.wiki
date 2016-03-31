@@ -1,19 +1,4 @@
 # Roadmap
-## 0.3.0
-
-Done:
-
-- **New file format:** open and plain text, or zipped in one file
-- **Markdown support** with basic highlighting
-- **Simplification:** removal of html, txt2tags and plain text formats (only mardkdown left)
-- **Windows mode:** simple or fiction
-- Adds GUI settings to change translation
-- Roadmap
-- Fix several bugs
-
-TODO before release:
-
-- Packages (windows, linux)
 
 ## 0.4.0
 
