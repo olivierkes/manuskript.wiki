@@ -20,6 +20,7 @@
 - Add colour to plots (and use them in story line)
 - Collaborative editing: file locks, read-only, (un)shared settings
 - Tool: recursive rename (with simple custom syntax like `"Part {n} > Chapter {n} > scene {n}"`)
+- Keyboard navigation in outline mode, to allow easy / quick creation of outline
 
 
 ## Maybe
