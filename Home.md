@@ -1,6 +1,7 @@
 # HowTo's
 
-* Compiling Manuskript in windows
+* [[Package manuskript for windows|[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]]
+
 
 # Roadmap
 
