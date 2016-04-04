@@ -1,0 +1,1 @@
+First, [[get manuskript to run|Run manuskript on OS X]] in your environnement.
