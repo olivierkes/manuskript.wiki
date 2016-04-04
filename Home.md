@@ -1,5 +1,7 @@
 # HowTo's
 
+
+* [[Run manuskript on OS X]]
 * [[Package manuskript for windows|[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]]
 
 
