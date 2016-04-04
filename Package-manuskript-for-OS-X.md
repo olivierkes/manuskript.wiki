@@ -37,3 +37,11 @@ Since pyenchant doesn't need both hunspell and aspell to work, and anyway instal
 
 ***
 
+# Compress / zip `dist/manuskript` folder
+
+    cd dist
+    zip manuskript-0.3.0-osx.zip -r manuskript
+
+Replace `0.3.0` by the proper version number of course.
+
+The file `manuskript-0.3.0-osx.zip` can now be deployed !
