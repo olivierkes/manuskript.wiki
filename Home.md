@@ -32,3 +32,4 @@
 - Focus mode (text not under cursor is lighter)
 - Symbolic / dynamic folders ("collections")
 - Auto name/icon formatting for folders
+- Portable App
