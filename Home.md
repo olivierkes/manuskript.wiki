@@ -4,6 +4,7 @@
 * [[Run manuskript on OS X]]
 * [[Package manuskript for windows|[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]]
 * [[Package manuskript for OS X]]
+* [[Installation-on-Linux-(Ubuntu)]]
 * [[Bundle manuskript for OS X with Platypus]]
 
 
