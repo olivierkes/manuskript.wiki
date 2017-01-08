@@ -8,6 +8,8 @@
 
     apt install python3 python3-pyqt5 python3-pyqt5.qtwebkit
 
+(accept other dependencies proposal)
+
 **Then run manuskript**
 
     bin/manuskript
