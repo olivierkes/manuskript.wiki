@@ -1,10 +1,13 @@
-**Complete the first part of sources uploading (as on website)**
+**Download sources:**
 
     git clone https://github.com/olivierkes/manuskript.git
     cd manuskript
+
+**Optional: switch to the develop branch (latest unreleased version)**
+
     git checkout develop
 
-**Complete request packets depedencies**
+**Install dependencies**
 
     apt install python3 python3-pyqt5 python3-pyqt5.qtwebkit
 
