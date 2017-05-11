@@ -9,7 +9,7 @@
 
 **Install dependencies**
 
-    apt install python3 python3-pyqt5 python3-pyqt5.qtwebkit libqt5svg5 python3-lxml python3-enchant zlibg1
+    apt install python3 python3-pyqt5 python3-pyqt5.qtwebkit libqt5svg5 python3-lxml python3-enchant zlib1g
 
 (accept other dependencies proposal)
 
