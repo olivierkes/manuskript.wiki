@@ -73,7 +73,7 @@ PyEnchant is used for spellchecking.
 # Run Manuskript
 
 ## Run manuskript from Source Code
-    
+
     bin/manuskript
 
 The above command assumes you are in the directory in which you installed manuskript.
