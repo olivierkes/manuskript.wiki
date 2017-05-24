@@ -103,7 +103,7 @@ Note that you can return to the master branch with the `git checkout master` com
 
 ## Run manuskript from Source Code
 
-Enter the following command in a command prompt:
+Enter the following command in a command prompt, or **Win**+**R** launcher:
 
     C:\Python34\python "C:\manuskript\bin\manuskript"
 
