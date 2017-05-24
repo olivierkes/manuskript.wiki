@@ -12,8 +12,8 @@ Text based commands in this guide should be run in a command prompt.
 
 Following are some ways to invoke a terminal session with different versions of Windows:
 
-* XP:  Use menu option **Start -> All Programs -> Accessories -> Command Prompt**
-* 7: &nbsp; &nbsp; Press **Windows Key** + **R** on keyboard to open launcher, type `cmd.exe` and press **Enter** key.
+* Use menu option **Start -> All Programs -> Accessories -> Command Prompt**
+* Press **Windows Key** + **R** on keyboard to open launcher, type `cmd.exe` and press **Enter** key.
 
 # INSTALLATION
 
