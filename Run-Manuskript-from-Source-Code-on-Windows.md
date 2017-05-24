@@ -76,10 +76,10 @@ _Git v2.10.0 is the last version to support Windows XP._
 
 1.  Open a command prompt as described earlier.
 
-2.  Choose and change to a directory to install the source code.  For example, your `My Documents` directory:
+2.  Choose and change to a directory to install the source code.  For example, your `C:\` directory:
 
         C:
-        cd \Documents and Settings\your-user-name\My Documents\
+        cd \
 
 3.  Use git to clone a copy of the source code your chosen directory.
 
@@ -105,6 +105,6 @@ Note that you can return to the master branch with the `git checkout master` com
 
 Enter the following command in a command prompt:
 
-    C:\Python34\python "C:\Documents and Settings\your-user-name\My Documents\manuskript\bin\manuskript"
+    C:\Python34\python "C:\manuskript\bin\manuskript"
 
 _Note that the above command requires the full directory path to the location in which you installed manuskript._
