@@ -60,6 +60,8 @@ https://pypi.python.org/pypi/lxml/3.4.4/
 
         pip install pyenchant
 
+    At time of writing v1.6.8 was installed.  You can specify this version with the `pip install pyenchant==1.6.8` command.
+
 4.  Close command prompt.
 
 ## Install Git and Manuskript
