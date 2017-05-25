@@ -22,30 +22,26 @@ Following are some ways to invoke a terminal session with different versions of 
 
 Manuskript is written in the Python (v3) programming language and uses the QT (v5) cross-platform UI framework and also requires some additional software.
 
-Download and install the following software:  
-_Note that I installed specific versions to work with Windows XP._
+Download and install the following software:
 
 ### Python v3.x
 
-Download Python v3.4.4 - Windows x86 installer and run the installer accepting all defaults:  
+Download [Python v3.4.4 - Windows MSI x86 installer](https://www.python.org/ftp/python/3.4.4/python-3.4.4.msi) and run the installer accepting all defaults.  
 https://www.python.org/downloads/windows/  
-_Note that v3.4.4 is the last version that works with Windows XP._
+_Python v3.4.4 is the last version that works with Windows XP._
 
 ### PyQT v5.x
 
-Download PyQt v5.5.1 for python v3.4 Windows 32 bit installer and run the installer accepting all defaults:  
-https://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.5.1/PyQt5-5.5.1-gpl-Py3.4-Qt5.5.1-x32.exe  
-_Note that v5.5.1 is the last version that works with Windows XP and Python v3.4_
+Download [PyQt v5.5.1 for python v3.4 Windows 32 bit installer](https://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.5.1/PyQt5-5.5.1-gpl-Py3.4-Qt5.5.1-x32.exe) and run the installer accepting all defaults.  
+https://sourceforge.net/projects/pyqt/files/PyQt5/  
+_PyQt v5.5.1 is the last version that works with Windows XP and Python v3.4.x_
 
 Note that 64 bit versions and newer versions are available from  
-https://www.riverbankcomputing.com/software/pyqt/download5  
-and  
-https://sourceforge.net/projects/pyqt/files/PyQt5.
-
+https://www.riverbankcomputing.com/software/pyqt/download5
 
 ### LXML
 
-Download `lxml-3.4.4.win32-py3.4.exe` and run the installer accepting all defaults:  
+Download [lxml-3.4.4.win32-py3.4.exe](https://pypi.python.org/packages/dd/6e/f0ffb41406def64554a21997ea03861c5089006a070b9de3e12321b7ab38/lxml-3.4.4.win32-py3.4.exe#md5=f193aed07ee95bc5d4805d7167b14740) and run the installer accepting all defaults.  
 https://pypi.python.org/pypi/lxml/3.4.4/
 
 ### PyEnchant (Optional - spell checker)
@@ -71,7 +67,7 @@ The source code for **Manuskript** is managed with the _git_ distributed version
 
 ### Install Git
 
-Download `Git-v2.10.0-32-bit.exe` and run the installer accepting all defaults:  
+Download [Git-v2.10.0-32-bit.exe](https://github.com/git-for-windows/git/releases/download/v2.10.0.windows.1/Git-2.10.0-32-bit.exe) and run the installer accepting all defaults.  
 https://github.com/git-for-windows/git/releases/tag/v2.10.0.windows.1  
 _Git v2.10.0 is the last version to support Windows XP._
 
