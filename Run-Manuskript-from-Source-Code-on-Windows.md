@@ -4,8 +4,7 @@ This guide describes the steps for installing and running **Manuskript** from so
 
 The steps include installing all necessary software dependencies.
 
-These steps were developed on Windows XP as a lowest common denominator for Windows.  The steps should work as is or as a guideline for newer version of Windows.  
-_Caveat:  I have not tested these steps with newer Windows versions._
+These steps were developed on Windows XP and also tested on Windows 7.  The steps should work as is or as a guideline for newer version of Windows.
 
 Text based commands in this guide should be run in a command prompt.
 
