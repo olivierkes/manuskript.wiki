@@ -25,7 +25,7 @@ Download and install the following software:
 
 ### Python v3.x
 
-Download [Python v3.4.4 - Windows MSI x86 installer](https://www.python.org/ftp/python/3.4.4/python-3.4.4.msi) and run the installer accepting all defaults.  
+Download [Python v3.4.4 - Windows x86 MSI installer](https://www.python.org/ftp/python/3.4.4/python-3.4.4.msi) and run the installer accepting all defaults.  
 https://www.python.org/downloads/windows/  
 _Python v3.4.4 is the last version that works with Windows XP._
 
