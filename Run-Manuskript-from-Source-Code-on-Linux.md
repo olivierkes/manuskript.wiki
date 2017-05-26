@@ -5,7 +5,7 @@ This guide describes the steps for installing and running **Manuskript** from so
 The steps include installing all necessary software dependencies.  These steps focus on _Debian_ and Debian based GNU/Linux distributions , such as _Ubuntu_ or _Mint_.  These commands may also work for other distros, though there may be some differences in the package names.
 
 * _Fedora_ or _CentOS_ - use `yum` or `dnf` package command instead of `apt`.
-* _openSuse_ - use `zypper` package command instead of `apt`
+* _openSUSE_ - use `zypper` package command instead of `apt`
 
 Every command in this guide should be run in a terminal session.
 
@@ -28,7 +28,13 @@ Following are some ways to invoke a terminal session with different window manag
 
 Manuskript is written in Python (v3) programming language and uses the cross-platform QT (v5) UI framework and also requires some additional software.
 
+**Debian/Ubuntu**:
+
     sudo apt install python3 python3-pyqt5 python3-pyqt5.qtwebkit libqt5svg5 python3-lxml zlib1g
+
+**Fedora**: _Some packages have different names._
+
+    su -c "dnf install python3 python3-qt5 python3-qt5-webkit python3-lxml"
 
 _Accept other dependencies proposal._
 
@@ -38,7 +44,7 @@ _Accept other dependencies proposal._
 
 PyEnchant is used for spellchecking.
 
-    apt install python3-enchant
+    sudo apt install python3-enchant
 
 ## Install Git
 
