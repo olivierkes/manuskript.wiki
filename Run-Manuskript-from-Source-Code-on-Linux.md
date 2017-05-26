@@ -50,8 +50,6 @@ PyEnchant is used for spellchecking.
 
     sudo apt install python3-enchant
 
-On openSUSE I installed _python3-enchant_ but for some reason spell check was not enabled.
-
 ## Install Git
 
 The source code for **Manuskript** is managed with the _git_ distributed version control system, and hence we need git to be able to clone a copy of the source code.
