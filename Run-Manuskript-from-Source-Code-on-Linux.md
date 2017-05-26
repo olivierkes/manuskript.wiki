@@ -22,7 +22,7 @@ Following are some ways to invoke a terminal session with different window manag
 * Unity: &nbsp; Left-click on the **Search** icon in the upper left-hand corner, type in `terminal`, then click on the **terminal** icon.
 * XFCE4: Use menu option **Applications Menu -> System -> XFCE Terminal**
 
-# INSTALLATION
+# PREREQUISITE PACKAGE INSTALLATION
 
 ## Install Required Software Packages
 
@@ -50,15 +50,43 @@ PyEnchant is used for spellchecking.
 
     sudo apt install python3-enchant
 
-## Install Git
+# MANUSKRIPT INSTALLATION
+
+The manuskript source code can be installed in one of two ways.  Choose one of the following options (A or B).
+
+## A: Download .zip or .tar.gz and Extract Source Code
+
+Download an official **sources** release **.zip** or **.tar.gz** file.  
+Note that these are NOT the files with _-linux_, _-osx_, or _-win32_ in the title.
+http://www.theologeek.ch/manuskript/download/
+
+Choose a directory to install the source code.  For example, your home directory:
+
+    cd /home/your-user-name
+
+Extract the source code.
+
+Either:
+
+    unzip ~/Downloads/name-of-file.zip
+
+Or:
+
+    tar -tvf ~/Downloads/name-of-file.tar.gz
+
+The above commands should create a _manuskript_ subdirectory.  Change into this subdirectory.
+
+    cd manuskript
+
+If you performed option A, then skip past option B to the section titled EXECUTION.
+
+## B: Install Git and Clone Source Code
 
 The source code for **Manuskript** is managed with the _git_ distributed version control system, and hence we need git to be able to clone a copy of the source code.
 
     sudo apt install git-core
 
 Note that the command `sudo` is used to acquire root privilege required to install software packages.
-
-## Download Source Code
 
 Choose a directory to install the source code.  For example, your home directory:
 
