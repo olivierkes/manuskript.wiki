@@ -34,7 +34,7 @@ Manuskript is written in Python (v3) programming language and uses the cross-pla
 
 **Fedora**: _Some packages have different names._
 
-    su -c "dnf install python3 python3-qt5 python3-qt5-webkit python3-lxml"
+    su -c "dnf install python3 python3-qt5 python3-qt5-webkit qt5-qtsvg python3-lxml zlib"
 
 _Accept other dependencies proposal._
 
