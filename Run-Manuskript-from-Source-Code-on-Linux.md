@@ -54,10 +54,10 @@ PyEnchant is used for spellchecking.
 
 The manuskript source code can be installed in one of two ways.  Choose one of the following options (A or B).
 
-## A: Download .zip or .tar.gz and Extract Source Code
+## A: Download zip or tar.gz and Extract Source Code
 
-Download an official **sources** release **.zip** or **.tar.gz** file.  
-Note that these are NOT the files with _-linux_, _-osx_, or _-win32_ in the filename.  
+Download an official **sources** release **zip** or **tar.gz** file.  
+Note that these are **NOT** the files with _-linux_, _-osx_, _-win32_, or _-windows_ in the filename.  
 http://www.theologeek.ch/manuskript/download/
 
 Choose a directory to install the source code.  For example, your home directory:
