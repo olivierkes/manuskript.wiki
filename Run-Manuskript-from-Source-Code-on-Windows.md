@@ -60,6 +60,16 @@ https://pypi.python.org/pypi/lxml/3.4.4/
 
 4.  Close command prompt.
 
+### MarkDown (Optional - provides Manuskript export as HTML)
+
+Use steps similar to those above to install _PyEnchant_.
+
+- Install MarkDown using pip.
+
+      pip install markdown
+
+  At time of writing v2.6.8 was installed.  You can specify this version with the `pip install markdown==2.6.8` command.
+
 ## Install Git and Manuskript
 
 The source code for **Manuskript** is managed with the _git_ distributed version control system, and hence we need git to be able to clone a copy of the source code.
