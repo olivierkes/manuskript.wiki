@@ -60,7 +60,7 @@ https://pypi.python.org/pypi/lxml/3.4.4/
 
 4.  Close command prompt.
 
-At time of writing the following dictionaries were installed:  `de_DE, en_AU, en_GB, en_US, and fr_FR`.
+At time of writing the following dictionaries were automatically installed with PyEnchant:  `de_DE, en_AU, en_GB, en_US, and fr_FR`.
 
 ### MarkDown (Optional - provides Manuskript export as HTML)
 
