@@ -50,6 +50,13 @@ PyEnchant is used for spellchecking.
 
     sudo apt install python3-enchant
 
+Install the desired language dictionary.  
+Each language is identified by a suffix (`en` for English, `fr` for French, `de` for German, etc.)
+
+For example to install the French `fr` dictionary use:
+
+    sudo apt install aspell-fr
+
 ### MarkDown
 
 MarkDown provides Manuskript export as HTML.
