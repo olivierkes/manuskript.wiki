@@ -11,15 +11,9 @@
 
 # Roadmap
 
-## 0.4.0
+## [Issues Identified for 0.5.0 Milestone](https://github.com/olivierkes/manuskript/milestone/4)
 
-- Export using multimarkdown
-- Custom icon for folder
-- Research folder, with other file types (pdf, images, ...). By drag'n'drop.
-- About window (with manuskript, python and pyqt version, etc.)
-- ...
-
-## In the near future
+## [Issues identified for a Future Milestone](https://github.com/olivierkes/manuskript/milestone/3)
 
 - Better markdown syntax highlighter
 - Markdown formatting
@@ -27,7 +21,10 @@
 - Collaborative editing: file locks, read-only, (un)shared settings
 - Tool: recursive rename (with simple custom syntax like `"Part {n} > Chapter {n} > scene {n}"`)
 - Keyboard navigation in outline mode, to allow easy / quick creation of outline
-
+- About window (with manuskript, python and pyqt version, etc.)
+- Export using multimarkdown
+- Custom icon for folder
+- Research folder, with other file types (pdf, images, ...). By drag'n'drop.
 
 ## Maybe
 
