@@ -36,7 +36,7 @@ Install all the necessary software required for creating the manuskript package.
 
         sudo apt install zip
 
- 2. Install pip, PyInstaller and PyQt5
+ 2. Install pip and PyInstaller
 
         sudo apt install python3-pip
         sudo pip3 install pyinstaller
