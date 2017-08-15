@@ -8,7 +8,7 @@ Before embarking on this procedure consider creating a clean 64-bit Virtual Mach
 
 - Need to use oldest version of Linux you plan to support.  See [Making Linux Apps Forward-Compatible](https://pyinstaller.readthedocs.io/en/stable/usage.html#making-linux-apps-forward-compatible).
 - Ensure no QT4 installed on system.  Otherwise pyinstaller attempts to include unneeded QT4 in the package if QT4 is found on the system.  See [PyQt5.QtCore and PyQt4.QtCore modules both wrap the QObject class](https://github.com/pyinstaller/pyinstaller/issues/2174).
-- [Binary package wheels are provided for Python v3.5 and later for 64-bit Linux, OS X and 32-bit and 64-bit Windows](https://www.riverbankcomputing.com/software/pyqt/download5).
+- Binary package [wheels are provided for Python v3.5 and later for 64-bit Linux, OS X and 32-bit and 64-bit Windows](https://www.riverbankcomputing.com/software/pyqt/download5).
 
 Users with 32-bit Linux will need to run Manuskript from source code.  See [Run Manuskript from Source Code on Linux](https://github.com/olivierkes/manuskript/wiki/Run-Manuskript-from-Source-Code-on-Linux).
 
