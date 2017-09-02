@@ -118,7 +118,7 @@ Use the following steps on a different computer or Virtual Machine to test that 
 
 # APPENDIX A: DISTRO TEST RESULTS
 
-These test results are for the [manuskript-0.4.0-1-linux64.zip](https://sourceforge.net/projects/manuskript/files/manuskript-0.4.0/manuskript-0.4.0-1-linux64.zip/download) package created using the above steps.
+These test results are for the [manuskript-0.4.0-1-linux64.zip](https://sourceforge.net/projects/manuskript/files/manuskript/manuskript-0.4.0/manuskript-0.4.0-1-linux64.zip/download) package created using the above steps.
 
     64 Bit Linux  | Manuskript | Spellcheck | Pandoc
     Distro        | Runs?      | Works? [1] | Works? [2]
