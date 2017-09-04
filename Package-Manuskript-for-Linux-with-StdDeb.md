@@ -3,20 +3,24 @@
 This guide describes the steps for creating a **.deb** package for
 Linux using stdeb.
 
-
 **WARNING**: _These steps are a Work-In-Progress and do not create a
              proper functioning package.  Steps or files may be
              missing or incorrect.  These steps were hastily thrown
              together before I put this endeavour on the back-burner._
-
-One major stumbling block is the PyQt5 requirement, for which I have
-not found a work-around.
 
 The purpose of documenting these steps is to capture my work so far,
 with the hope of later solving all issues so that **.deb** packages
 can be created for Manuskript.  The reason why I am trying to create
 **.deb** packages is that these _should_ be much easier for users to
 install.
+
+One major stumbling block is the PyQt5 requirement, for which I have
+not found a work-around.
+
+**THOUGHT FOR NEXT ATTEMPT**: _Try a different debian based distro to
+  create the .deb package.  Apparently PyQt5 binary wheels are
+  provided for Python v3.5 and later for 64-bit Linux.  Debian 8
+  Jessie has Python v3.4._
 
 # CONSIDERATIONS
 
@@ -110,7 +114,7 @@ Using Virtual Python environment is great for testing.
 
 ## Test setup.py
 
-With _venv_ python virtual envirment activated:
+With _venv_ python virtual environment activated:
 
     python3 setup.py install
 
