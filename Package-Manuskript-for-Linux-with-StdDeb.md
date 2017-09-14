@@ -17,16 +17,17 @@ install.
 One major stumbling block is the PyQt5 requirement, for which I have
 not found a work-around.
 
-**THOUGHT FOR NEXT ATTEMPT**: _Try a different debian based distro to
-  create the .deb package.  Apparently PyQt5 binary wheels are
-  provided for Python v3.5 and later for 64-bit Linux.  Debian 8
-  Jessie has Python v3.4._
-
 # CONSIDERATIONS
 
-I used a Virtual Machine containing Debian Jessie 64-bit, that had a
-pre-existing environment set up to
+I used a Virtual Machine containing Debian 9 Stretch 64-bit, that had
+a pre-existing environment set up to
 [Package Manuskript for Linux with PyInstaller](https://github.com/olivierkes/manuskript/wiki/Package-Manuskript-for-Linux-with-PyInstaller).
+
+I choose Debian Stretch 64-bit because PyQt5 binary wheels are
+provided for Python v3.5 and later for 64-bit Linux.
+
+  - Debian 9 Stretch includes Python v3.5.
+  - Debian 8 Jessie includes Python v3.4.
 
 The guidelines I roughly followed are contained in:
 
@@ -52,6 +53,9 @@ page.
 
     sudo apt-get install python3-pip
 
+    # Needed for "...stdeb.command bdist_deb" command
+    sudo apt-get install python3-stdeb
+
 See [PyPA - Installing pip/setuptools/wheel with Linux Package Managers](https://python-packaging-user-guide.readthedocs.io/guides/installing-using-linux-tools/#installing-pip-setuptools-wheel-with-linux-package-managers).
 
 ### Install Development Software
@@ -70,6 +74,14 @@ Ubuntu_ dependencies.
 ### Need two packages when installing `lxml` via setup.py
 
     sudo apt-get install libxml2-dev libxslt1-dev
+
+### Need some files.
+
+    touch README.rst
+
+    # Needed so that it is included by setup.py:find_packages()
+    touch manuskript/ui/tools/__init__.py
+
 
 # PACKAGE CREATION
 
@@ -101,7 +113,7 @@ Using Virtual Python environment is great for testing.
 
   - Install the prerequisite _venv_ software.
 
-        sudo apt-get instal python3-venv
+        sudo apt-get install python3-venv
 
   - Create the virtual environment
 
@@ -115,6 +127,9 @@ Using Virtual Python environment is great for testing.
 ## Test setup.py
 
 With _venv_ python virtual environment activated:
+
+    # Installs PyQt5 binary wheel which cannot be required in setup.py file
+    pip3 install pyqt5
 
     python3 setup.py install
 
@@ -219,11 +234,14 @@ setup(
     # your project is installed. For an analysis of "install_requires" vs pip's
     # requirements files see:
     # https://packaging.python.org/en/latest/requirements.html
+    #
     # NOTE:  PyQt5 cannot be required in setup.py and must be
-    #        installed separately.
+    #        installed separately.  Use:
+    #            pip3 install pyqt5
+    #   See:
     #   https://stackoverflow.com/questions/4628519/is-it-possible-to-require-pyqt-from-setuptools-setup-py
     #   http://movingthelamppost.com/blog/html/2013/07/12/installing_pyqt____because_it_s_too_good_for_pip_or_easy_install_.html
-    install_requires=['lxml', 'markdown', 'pyenchant'],
+    install_requires=['pyqt5', 'lxml', 'markdown', 'pyenchant'],
 
     # List additional groups of dependencies here (e.g. development
     # dependencies). You can install these using the following syntax,
@@ -251,14 +269,17 @@ setup(
     # In this case, 'data_file' will be installed into '<sys.prefix>/my_data'
     #data_files=[('share/applications/', ['manuskript.desktop'])],
 
+    # Premade Scripts
+    scripts=['bin/manuskript'],
+
     # To provide executable scripts, use entry points in preference to the
     # "scripts" keyword. Entry points provide cross-platform support and allow
     # pip to create the appropriate form of executable for the target platform.
-    entry_points={
-        'console_scripts': [
-            'manuskript=manusrkipt:main',
-        ],
-    },
+    #entry_points={
+    #    'console_scripts': [
+    #        'manuskript=manuskript:main',
+    #    ],
+    #},
 )
 ```
 ----- end setup.py -----
