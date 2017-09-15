@@ -1,6 +1,12 @@
 # HowTo's
 
 ## Installing
+
+### Install Binary (_Easier_)
+* [Manuskript Download](http://www.theologeek.ch/manuskript/download/)
+* [Alternate Manuskript Download](https://sourceforge.net/projects/manuskript/files/manuskript/)
+
+### Install Source Code (_More Work, Runs on More OS Platforms_)
 * [[Run Manuskript from Source Code on Linux]]
 * [[Run Manuskript from Source Code on Windows]]
 * [[Run manuskript on OS X]]
