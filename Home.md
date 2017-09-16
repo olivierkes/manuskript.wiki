@@ -4,7 +4,7 @@
 
 ### Install Binary (_Easier_)
 * [Manuskript Download](http://www.theologeek.ch/manuskript/download/)
-* [Alternate Manuskript Download](https://sourceforge.net/projects/manuskript/files/manuskript/)
+* [Alternate Manuskript Download](https://sourceforge.net/projects/manuskript/files/manuskript/) - Newer packages by Curtis Gedak
 
 ### Install Source Code (_More Work, Runs on More OS Platforms_)
 * [[Run Manuskript from Source Code on Linux]]
