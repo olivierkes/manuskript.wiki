@@ -19,6 +19,10 @@
 * [[Package manuskript for OS X]]
 * [[Bundle manuskript for OS X with Platypus]]
 
+## Using
+
+* [[How to start a new project]]
+
 # Roadmap
 
 ## [Issues Identified for 0.5.0 Milestone](https://github.com/olivierkes/manuskript/milestone/4)
