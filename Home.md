@@ -13,8 +13,13 @@
 
 ## Using
 
+### General
+
 * [[How to start a new project]]
 
+### Linux
+
+* [[How to run manuskript globally, from anywhere]]
 
 ## Future Plans
 
