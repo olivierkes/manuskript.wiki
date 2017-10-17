@@ -15,6 +15,11 @@
 
 * [[How to start a new project]]
 
+
+## Future Plans
+
+* [[Roadmap]]
+
 ## Packaging (for release zip file)
 * [[Package Manuskript for Linux with PyInstaller]]
 * [[Package Manuskript for Linux with StdDeb]] - **NOTE: _Work-In-Progess_**
@@ -22,27 +27,3 @@
 * [[OLDER HOWTO - Generate Windows binaries with pyInstaller|[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]]
 * [[Package manuskript for OS X]]
 * [[Bundle manuskript for OS X with Platypus]]
-
-# Roadmap
-
-## [Issues Identified for 0.5.0 Milestone](https://github.com/olivierkes/manuskript/milestone/4)
-
-## [Issues identified for a Future Milestone](https://github.com/olivierkes/manuskript/milestone/3)
-
-- Better markdown syntax highlighter
-- Markdown formatting
-- Add colour to plots (and use them in story line)
-- Collaborative editing: file locks, read-only, (un)shared settings
-- Tool: recursive rename (with simple custom syntax like `"Part {n} > Chapter {n} > scene {n}"`)
-- Keyboard navigation in outline mode, to allow easy / quick creation of outline
-- About window (with manuskript, python and pyqt version, etc.)
-- Export using multimarkdown
-- Custom icon for folder
-- Research folder, with other file types (pdf, images, ...). By drag'n'drop.
-
-## Maybe
-
-- Focus mode (text not under cursor is lighter)
-- Symbolic / dynamic folders ("collections")
-- Auto name/icon formatting for folders
-- Portable App
