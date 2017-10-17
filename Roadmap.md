@@ -1,5 +1,3 @@
-# Roadmap
-
 ## [Issues Identified for 0.5.0 Milestone](https://github.com/olivierkes/manuskript/milestone/4)
 
 ## [Issues identified for a Future Milestone](https://github.com/olivierkes/manuskript/milestone/3)
