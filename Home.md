@@ -25,5 +25,5 @@
 * [[Package Manuskript for Linux with StdDeb]] - **NOTE: _Work-In-Progess_**
 * [[Package Manuskript for Windows with PyInstaller]]
 * [[OLDER HOWTO - Generate Windows binaries with pyInstaller|[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]]
-* [[Package manuskript for OS X]]
+* [[Package Manuskript for OS X with PyInstaller|Package manuskript for OS X]]
 * [[Bundle manuskript for OS X with Platypus]]
