@@ -11,6 +11,10 @@
 * [[Run Manuskript from Source Code on Windows]]
 * [[Run manuskript on OS X]]
 
+## Using
+
+* [[How to start a new project]]
+
 ## Packaging (for release zip file)
 * [[Package Manuskript for Linux with PyInstaller]]
 * [[Package Manuskript for Linux with StdDeb]] - **NOTE: _Work-In-Progess_**
@@ -18,10 +22,6 @@
 * [[OLDER HOWTO - Generate Windows binaries with pyInstaller|[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]]
 * [[Package manuskript for OS X]]
 * [[Bundle manuskript for OS X with Platypus]]
-
-## Using
-
-* [[How to start a new project]]
 
 # Roadmap
 
