@@ -6,6 +6,10 @@
 * [Manuskript Download](http://www.theologeek.ch/manuskript/download/)
 * [Alternate Manuskript Download](https://sourceforge.net/projects/manuskript/files/manuskript/) - Newer packages by Curtis Gedak
 
+_**NOTE: Binary packages do not support direct entry of accented characters from non-US keyboards.**  
+Work-around is to use [compose key combinations](https://en.wikipedia.org/wiki/Compose_key#Common_compose_combinations) or copy/paste to enter accented characters.  
+See [Issue #105](https://github.com/olivierkes/manuskript/issues/105), and [Issue #141](https://github.com/olivierkes/manuskript/issues/141)._
+
 ### Install Source Code (_More Work, Runs on More OS Platforms_)
 * [[Run Manuskript from Source Code on Linux]]
 * [[Run Manuskript from Source Code on Windows]]
