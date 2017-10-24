@@ -20,6 +20,7 @@ See [Issue #58](https://github.com/olivierkes/manuskript/issues/58), [Issue #105
 ### General
 
 * [[How to start a new project]]
+* [Using Manuskript to Write a Fiction Novel](http://gedakc.users.sourceforge.net/display-doc.php?name=manuskript-novel-writing)
 
 ### Linux
 
