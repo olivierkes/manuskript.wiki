@@ -37,3 +37,4 @@ See [Issue #58](https://github.com/olivierkes/manuskript/issues/58), [Issue #105
 * [[OLDER HOWTO - Generate Windows binaries with pyInstaller|[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]]
 * [[Package Manuskript for OS X with PyInstaller|Package manuskript for OS X]]
 * [[Bundle manuskript for OS X with Platypus]]
+* [[Creating manuskript binary for Android and IOS]] - **_To Be Done_**
