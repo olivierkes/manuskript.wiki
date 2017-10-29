@@ -30,7 +30,12 @@ See [Issue #58](https://github.com/olivierkes/manuskript/issues/58), [Issue #105
 
 * [[Roadmap]]
 
-## Packaging (for release zip file)
+## Contributing
+
+* [[Translate Manuskript]] in a new language, or update existing translation
+
+### Packaging (for release zip file)
+
 * [[Package Manuskript for Linux with PyInstaller]]
 * [[Package Manuskript for Linux with StdDeb]] - **NOTE: _Work-In-Progess_**
 * [[Package Manuskript for Windows with PyInstaller]]
