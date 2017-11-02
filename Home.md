@@ -4,8 +4,7 @@
 
 ### Install Binary (_Easier_)
 * [Manuskript Download](http://www.theologeek.ch/manuskript/download/)
-* [Alternate Manuskript Download](https://sourceforge.net/projects/manuskript/files/manuskript/) - Newer packages by Curtis Gedak
-
+* [Alternate Manuskript Download](https://sourceforge.net/projects/manuskript/files/manuskript/)
 >_**NOTE: Binary packages do not support direct entry of accented characters from non-US keyboards.**  
 Work-around is to use [compose key combinations](https://en.wikipedia.org/wiki/Compose_key#Common_compose_combinations), or copy/paste to enter accented characters, or install source code.  
 See [Issue #58](https://github.com/olivierkes/manuskript/issues/58), [Issue #105](https://github.com/olivierkes/manuskript/issues/105), and [Issue #141](https://github.com/olivierkes/manuskript/issues/141)._
