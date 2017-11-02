@@ -8,7 +8,6 @@
 - Collaborative editing: file locks, read-only, (un)shared settings
 - Tool: recursive rename (with simple custom syntax like `"Part {n} > Chapter {n} > scene {n}"`)
 - Keyboard navigation in outline mode, to allow easy / quick creation of outline
-- About window (with manuskript, python and pyqt version, etc.)
 - Export using multimarkdown
 - Custom icon for folder
 - Research folder, with other file types (pdf, images, ...). By drag'n'drop.
