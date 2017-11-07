@@ -24,6 +24,7 @@ As of now, manuskript, can import and export in the following formats:
 **Import:** 
 
 - It's theoretically possible to import all of the above using pandoc. This will probably be supported in manuskript 0.6.0.
+- You can test the current develop progress on branch [`feature/importers`](https://github.com/olivierkes/manuskript/tree/feature/importers)
 - Other formats possibly imported through pandoc: `commonmark`, `docbook`, `haddock`, `json`, `mediawiki`, `org`, `t2t`, `textile`, `twiki`
 
 **Export:**
