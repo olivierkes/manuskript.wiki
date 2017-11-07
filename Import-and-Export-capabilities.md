@@ -1,5 +1,11 @@
-# Extra Export Formats
+# Extra Import/Export Formats
 Manuskript relies a lot on pandoc to export projects. Install [pandoc](https://pandoc.org/installing.html) for more export document formats such as ePub, OpenDocument (LibreOffice), and DocX (MS Word). See the whole list below.
+
+# Acces to Import / Export windows
+
+Launch **Import** with `File > Import…` or `F7` and **Export** with `File > Compile` or `F6`:
+
+![image](https://user-images.githubusercontent.com/1192933/32514513-824913d0-c3fd-11e7-9a9e-f79a846d19a8.png)
 
 # Overview of actual import/export support
 
