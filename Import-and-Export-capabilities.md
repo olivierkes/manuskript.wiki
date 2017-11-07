@@ -1,5 +1,5 @@
 # Extra Import/Export Formats
-Manuskript relies a lot on pandoc to export projects. Install [pandoc](https://pandoc.org/installing.html) for more export document formats such as ePub, OpenDocument (LibreOffice), and DocX (MS Word). See the whole list below.
+:warning: Manuskript relies a lot on **pandoc** to export projects. Install [pandoc](https://pandoc.org/installing.html) for more export document formats such as ePub, OpenDocument (LibreOffice), and DocX (MS Word). See the whole list below. 
 
 # Acces to Import / Export windows
 
