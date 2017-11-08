@@ -79,10 +79,6 @@ Ubuntu_ dependencies.
 
     touch README.rst
 
-    # Needed so that it is included by setup.py:find_packages()
-    touch manuskript/ui/tools/__init__.py
-
-
 # PACKAGE CREATION
 
 Try to create packages:
@@ -149,7 +145,26 @@ _Note: All required software installs with the exception of `pyqt5`._
 ----- begin setup.py -----
 
 ```
-"""A setuptools based setup module.
+""" setup.py - A setuptools based setup module.
+Copyright (C) 2017 Olivier Keshavjee
+
+This file is part of Manuskript.
+
+Manuskript is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+Manuskript is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with Manuskript.  If not, see <http://www.gnu.org/licenses/>.
+
+
+A setuptools based setup module.
 See:
 https://packaging.python.org/en/latest/distributing.html
 https://github.com/pypa/sampleproject
@@ -161,6 +176,8 @@ from setuptools import setup, find_packages
 from codecs import open
 from os import path
 import sys
+
+from manuskript.version import getVersion
 
 here = path.abspath(path.dirname(__file__))
 
@@ -176,7 +193,7 @@ setup(
     # Versions should comply with PEP440.  For a discussion on single-sourcing
     # the version across setup.py and the project code, see
     # https://packaging.python.org/en/latest/single_source_version.html
-    version='0.4.1',
+    version=getVersion(),
 
     description='An open source tool for writers',
     long_description=long_description,
@@ -212,11 +229,12 @@ setup(
 
         # Specify the Python versions you support here. In particular, ensure
         # that you indicate whether you support Python 2, Python 3 or both.
-        'Programming Language :: Python :: 3',
+        #'Programming Language :: Python :: 3',
         #'Programming Language :: Python :: 3.2',
         #'Programming Language :: Python :: 3.3',
         #'Programming Language :: Python :: 3.4',
-        #'Programming Language :: Python :: 3.5',
+        'Programming Language :: Python :: 3.5',
+        'Programming Language :: Python :: 3.6',
     ],
 
     # What does your project relate to?
