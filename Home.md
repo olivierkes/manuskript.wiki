@@ -23,6 +23,7 @@ See [Issue #58](https://github.com/olivierkes/manuskript/issues/58), [Issue #105
 * [Using Manuskript to Write a Fiction Novel](http://gedakc.users.sourceforge.net/display-doc.php?name=manuskript-novel-writing)
 * [[Import and Export capabilities]]
 * [[How to keep track of important items]]
+* [[Fullscreen mode]]
 
 ### Linux
 
