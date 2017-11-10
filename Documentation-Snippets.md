@@ -1,3 +1,5 @@
+Bits and pieces of info that could be used someday in a proper documentation.
+
 # Split scenes
 
 In the new **Documents** menu:
