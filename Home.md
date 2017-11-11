@@ -39,7 +39,7 @@ See [Issue #58](https://github.com/olivierkes/manuskript/issues/58), [Issue #105
 
 ### Packaging (for release zip file)
 
-* [[Package Manuskript for Linux with PyInstaller]] ([[otes-for-linux-packagers:-removable-files]])
+* [[Package Manuskript for Linux with PyInstaller]] ([[Notes-for-linux-packagers:-removable-files]])
 * [[Package Manuskript for Windows with PyInstaller]]
 * [[Package Manuskript for OS X with PyInstaller|Package manuskript for OS X]]
 * [[Bundle manuskript for OS X with Platypus]]
