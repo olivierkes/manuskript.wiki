@@ -188,7 +188,10 @@ setup(
     version=getVersion(),
 
     description='An open source tool for writers',
-    long_description='Manuskript is an open source tool for writers.  It provides a rich environment to help writers create their first draft and then further refine and edit their masterpiece.',
+    long_description=('Manuskript is an open source tool for writers.  It '
+                      'provides a rich environment to help writers create '
+                      'their first draft and then further refine and edit '
+                      'their masterpiece.'),
 
     # The project's main homepage.
     url='https://github.com/olivierkes/manuskript',
