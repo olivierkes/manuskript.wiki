@@ -75,10 +75,6 @@ Ubuntu_ dependencies.
 
     sudo apt-get install libxml2-dev libxslt1-dev
 
-### Need some files.
-
-    touch README.rst
-
 # PACKAGE CREATION
 
 Try to create packages:
@@ -183,10 +179,6 @@ here = path.abspath(path.dirname(__file__))
 
 sys.path.insert(0, path.dirname(path.abspath(__file__)))
 
-# Get the long description from the README file
-with open(path.join(here, 'README.rst'), encoding='utf-8') as f:
-    long_description = f.read()
-
 setup(
     name='manuskript',
 
@@ -196,7 +188,7 @@ setup(
     version=getVersion(),
 
     description='An open source tool for writers',
-    long_description=long_description,
+    long_description='Manuskript is an open source tool for writers.  It provides a rich environment to help writers create their first draft and then further refine and edit their masterpiece.',
 
     # The project's main homepage.
     url='https://github.com/olivierkes/manuskript',
