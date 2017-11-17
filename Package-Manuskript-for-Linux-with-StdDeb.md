@@ -89,13 +89,13 @@ Runs to completion.
 
     python3 setup.py bdist_wheel
 
-Runs to completion if no `pyqt5` in `install_requires`.
+Runs to completion.
 
 ## Create **.deb** distribution
 
     python3 setup.py --command-packages=stdeb.command bdist_deb
 
-Runs to completion if no `pyqt5` in `install_requires`.
+Fails to runs to completion.
 
 # TESTING
 
@@ -133,6 +133,7 @@ _Note: All required software installs with the exception of `pyqt5`._
   - [StackOverflow - Is it possible to require PyQt from setuptools setup.py?](https://stackoverflow.com/questions/4628519/is-it-possible-to-require-pyqt-from-setuptools-setup-py)
   - [StackOverflow - Can I use setup.py to pack an app that requires PyQt5?](https://stackoverflow.com/questions/37311505/can-i-use-setup-py-to-pack-an-app-that-requires-pyqt5)
   - [Installing PyQt... because it’s too good for pip or easy_install.](http://movingthelamppost.com/blog/html/2013/07/12/installing_pyqt____because_it_s_too_good_for_pip_or_easy_install_.html)
+  - [stdeb - Python to Debian source package conversion utility](https://pypi.python.org/pypi/stdeb)
 
 # APPENDIX A: `setup.py`
 
