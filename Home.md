@@ -39,10 +39,11 @@ See [Issue #58](https://github.com/olivierkes/manuskript/issues/58), [Issue #105
 
 ### Packaging (for release zip file)
 
-* [[Package Manuskript for Linux with PyInstaller]] (Notes for linux packagers: [[removable files|Notes for linux packagers: removable files]])
+* [[Package Manuskript for Linux with dpkg]]
 * [[Package Manuskript for Windows with PyInstaller]]
 * [[Package Manuskript for OS X with PyInstaller|Package manuskript for OS X]]
 * [[Bundle manuskript for OS X with Platypus]]
-* [[Package Manuskript for Linux with Stdeb]] - **NOTE: _Work-In-Progess_**
+* [[Package Manuskript for Linux with PyInstaller]] (Notes for linux packagers: [[removable files|Notes for linux packagers: removable files]])
+* [[Package Manuskript for Linux with Stdeb]] - **NOTE: _Does Not Work_**
 * [[OLDER HOWTO - Generate Windows binaries with pyInstaller|[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]]
 * [[Creating manuskript binary for Android and IOS]] - **_Help Wanted_**
