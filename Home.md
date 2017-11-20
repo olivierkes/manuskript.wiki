@@ -39,7 +39,8 @@ See [Issue #58](https://github.com/olivierkes/manuskript/issues/58), [Issue #105
 
 ### Packaging (for release package file)
 
-* [[Package Manuskript for Linux with dpkg]]
+* [[Package Manuskript for Linux with dpkg]] --> .deb
+* [[Package Manuskript for Linux with rpm]] --> .rpm
 * [[Package Manuskript for Linux with PyInstaller]] (Notes for linux packagers: [[removable files|Notes for linux packagers: removable files]])
 * [[Package Manuskript for Windows with PyInstaller]]
 * [[Package Manuskript for OS X with PyInstaller|Package manuskript for OS X]]
