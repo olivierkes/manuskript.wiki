@@ -163,7 +163,7 @@ In all of the steps replace the following variables with values:
         Homepage: https://github.com/olivierkes/manuskript/
         Source: https://github.com/olivierkes/manuskript/archive/0.5.0.tar.gz
         Depends: python3, python3-pyqt5, python3-pyqt5.qtwebkit, libqt5svg5, python3-lxml, zlib1g, python3-enchant, python3-markdown, pandoc
-                Suggests: texlive-latex-recommended
+        Suggests: texlive-latex-recommended
 
     *----- end control -----*
 
