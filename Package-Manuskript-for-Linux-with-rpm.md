@@ -46,7 +46,7 @@ Install tools needed to build package.
         mkdir manuskript-0.5.0
         dpkg -x /path-to/manuskript-0.5.0-1.deb manuskript-0.5.0
         # Clean up unneeded source files
-        rm manuskript-0.5.0/usr/share/manuskript/{.codeclimate.yml,.gitignore}
+        rm manuskript-0.5.0/usr/share/manuskript/{.codeclimate.yml,.gitignore,.travis.yml}
         tar -czf manuskript-0.5.0.tar.gz manuskript-0.5.0/
         mv manuskript-0.5.0.tar.gz SOURCES/
 		rm -rf manuskript-0.5.0/
