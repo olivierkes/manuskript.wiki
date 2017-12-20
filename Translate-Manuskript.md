@@ -2,6 +2,15 @@ This will help you to translate Manuskript:
 * in a new language
 * or updating existing translation
 
+# NOTE: web translation
+
+As of today (December 2017), it's possible to translate manuskript using weblate. You can check that here: https://hosted.weblate.org/projects/manuskript/translations/
+
+It's new, so I'm not sure how it will work yet. But you'll have to create an account, and then you can either update existing translation, or start a new one.
+
+[Create a new issue](https://github.com/olivierkes/manuskript/issues/new) if you have questions about that.
+
+The methodology below does not use web translation and is still valid, refer to that if you don't want web translation.
 
 # A. Translate manuskript to a new language
 
