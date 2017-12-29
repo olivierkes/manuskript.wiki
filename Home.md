@@ -10,7 +10,7 @@
 ### Install Source Code (_More Work, Runs on More OS Platforms_)
 * [[Run Manuskript from Source Code on Linux]]
 * [[Run Manuskript from Source Code on Windows]]
-* [[Run manuskript on OS X]]
+* [[Run Manuskript from Source Code on Mac OS X|Run manuskript on OS X]]
 
 ## Using
 
