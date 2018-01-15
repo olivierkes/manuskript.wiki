@@ -45,5 +45,5 @@
 * [[Package Manuskript for OS X with PyInstaller|Package manuskript for OS X]]
 * [[Bundle manuskript for OS X with Platypus]]
 * [[Package Manuskript for Linux with Stdeb]] - **NOTE: _Does Not Work_**
-* [[[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]] - **NOTE: _Older HowTo_**
+* [[[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)|[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]] - **NOTE: _Older HowTo_**
 * [[Creating manuskript binary for Android and IOS]] - **_Help Wanted_**
