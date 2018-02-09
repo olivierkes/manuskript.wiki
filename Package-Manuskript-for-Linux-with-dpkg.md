@@ -53,7 +53,7 @@ In all of the steps replace the following variables with values:
         {PkgVersion}/usr/share/{AppName}
         {PkgVersion}/usr/share/{AppName}/{AppName-files}   # Python code
 
-   Now the code to do this:
+    Now the code to do this:
 
         mkdir dist
         cd dist
