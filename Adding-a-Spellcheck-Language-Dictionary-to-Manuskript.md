@@ -77,3 +77,14 @@ With the Windows PyInstaller package the enchant dictionary files are stored und
 # Mac OS X
 
 *To be filled out by someone with access to Mac OS X*.
+
+
+# Troubleshooting
+
+## If all words are marked as incorrect (Windows)
+
+Please make sure you downloaded *plain* versions of dictionary files.
+As the docs stated:
+With a web browser right-click on *plain* and choose **Save link as** or **Save target as**.
+
+
