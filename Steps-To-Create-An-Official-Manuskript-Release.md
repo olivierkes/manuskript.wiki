@@ -44,6 +44,10 @@ Steps
    translation process.**_
 
    - Contact translation members about upcoming release in **1 week**?
+
+     _During this week no changes to strings are allowed._  
+     _Ideally no changes are made to the source code other than translation updates._
+
    - Incorporate translation updates
 
 4. PREPARE CHANGELOG
@@ -68,6 +72,10 @@ Steps
          git add manuskript/version.py CHANGELOG.md
          git commit -m "==========   manuskript-x.y.z   =========="
 
+   - Check git tree
+
+         gitk --all
+
    - Push updates to the **develop** branch
 
          git push
@@ -82,10 +90,6 @@ Steps
    - Stamp production version label on git repository
 
          git tag -a X.Y.Z -m "manuskript-x.y.z release"
-
-   - Check git tree
-
-         gitk --all
 
    - Push updates to the git repository
 
