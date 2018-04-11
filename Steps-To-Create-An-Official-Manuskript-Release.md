@@ -99,6 +99,7 @@ Steps
 
 9. UPDATE PROJECT WEB SITE
 
+   - Update [Download](http://www.theologeek.ch/manuskript/download/) page
+
    - Announce new release on http://www.theologeek.ch/manuskript/
 
-   - Update [Download](http://www.theologeek.ch/manuskript/download/) page
