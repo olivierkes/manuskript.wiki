@@ -47,3 +47,7 @@
 * [[Package Manuskript for Linux with Stdeb]] - **NOTE: _Does Not Work_**
 * [[[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)|[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]] - **NOTE: _Older HowTo_**
 * [[Creating manuskript binary for Android and IOS]] - **_Help Wanted_**
+
+### Releasing Official Version
+
+* [[Steps To Create An Official Manuskript Release]]
