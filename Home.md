@@ -34,6 +34,10 @@
 
 ## Contributing
 
+All Pull Requests should be based on the **develop** branch.
+
+### Translating
+
 * [[Translate Manuskript]] in a new language, or update existing translation
 
 ### Packaging (for release package file)
