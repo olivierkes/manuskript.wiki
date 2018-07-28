@@ -41,7 +41,10 @@ Install tools needed to build package.
 
         cd ~/rpmbuild
 
- 4. Create tarball using deb package.
+ 4. Create tarball using deb package.  
+    _Using deb package means we don't need to recreate
+     `/usr/bin/manuskript` and `/usr/share/application/manuskript.desktop`
+    files._
 
         mkdir manuskript-0.5.0
         dpkg -x /path-to/manuskript-0.5.0-1.deb manuskript-0.5.0
