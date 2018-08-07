@@ -31,12 +31,12 @@ Steps
    - Create new
      [draft release area for **N**](https://github.com/olivierkes/manuskript/releases).
 
+   - Create future release milestone **N+1**.
+
    - Close current project release milestone **N-1**.
 
    - Ensure all issues and pull requests are completed for milestone **N**, or
      move to a different milestone.
-
-   - Create future release milestone **N+1**.
 
 3. NOTIFY TRANSLATION TEAMS OF UPCOMING RELEASE
 
