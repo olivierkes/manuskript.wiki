@@ -100,6 +100,8 @@ Steps
 
    - Wait for Travis Continuous Integration builds/tests to complete
 
+   - _**IF** need to retrigger Travis CI builds/tests then change tag with `git tag -a 0.7.0 -m "Manuskript 0.7.0" --force` and re-push with `git push --tags --force` commands._
+
 7. PREPARE RELEASE PACKAGES
 
    - GNU/Linux
