@@ -14,9 +14,9 @@ Assumptions
 
 ### Version Numbers
 
-- **N-1** is the current production release (e.g., *0.6.0*)
-- **N**   is the upcoming version about to be released (e.g., *0.7.0*)
-- **N+1** is a release at some unknown point in the future (e.g., *0.8.0*)
+- **N-1** is the current production release (e.g., *0.7.0*)
+- **N**   is the upcoming version about to be released (e.g., *0.8.0*)
+- **N+1** is a release at some unknown point in the future (e.g., *0.9.0*)
  
 Steps
 -----
@@ -100,7 +100,7 @@ Steps
 
    - Wait for Travis Continuous Integration builds/tests to complete
 
-   - _**IF** need to retrigger Travis CI builds/tests then change tag with `git tag -a 0.7.0 -m "Manuskript 0.7.0" --force` and re-push with `git push --tags --force` commands._
+   - _**IF** need to retrigger Travis CI builds/tests then change tag with `git tag -a X.Y.Z -m "Manuskript X.Y.Z" --force` and re-push with `git push --tags --force` commands._
 
 7. PREPARE RELEASE PACKAGES
 
