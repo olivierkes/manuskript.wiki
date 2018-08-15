@@ -93,8 +93,9 @@ Steps
 
          git tag -a X.Y.Z -m "manuskript-x.y.z release"
 
-   - Push updates/tags to the git repository
+   - Push updates and tags to the git repository
 
+         git push
          git push --tags
 
    - Wait for Travis Continuous Integration builds/tests to complete
