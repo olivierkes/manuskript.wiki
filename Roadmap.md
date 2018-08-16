@@ -1,20 +1,16 @@
-## [Issues Identified for 0.7.0 Milestone](https://github.com/olivierkes/manuskript/milestone/6)
+## [Issues Identified for 0.8.0 Milestone](https://github.com/olivierkes/manuskript/milestone/7)
 
 ## [Issues identified for a Future Milestone](https://github.com/olivierkes/manuskript/milestone/3)
 
-- Better markdown syntax highlighter
-- Markdown formatting
 - Add colour to plots (and use them in story line)
 - Collaborative editing: file locks, read-only, (un)shared settings
 - Tool: recursive rename (with simple custom syntax like `"Part {n} > Chapter {n} > scene {n}"`)
 - Keyboard navigation in outline mode, to allow easy / quick creation of outline
-- Export using multimarkdown
 - Custom icon for folder
 - Research folder, with other file types (pdf, images, ...). By drag'n'drop.
 
 ## Maybe
 
-- Focus mode (text not under cursor is lighter)
 - Symbolic / dynamic folders ("collections")
 - Auto name/icon formatting for folders
 - Portable App
