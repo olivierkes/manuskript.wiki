@@ -34,7 +34,9 @@
 
 ## Contributing
 
-All Pull Requests should be based on the **develop** branch.
+### Developing
+
+* All code changes and Pull Requests should be based on the **develop** branch.
 
 ### Translating
 
