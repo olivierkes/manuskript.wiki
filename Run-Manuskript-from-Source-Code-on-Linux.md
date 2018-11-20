@@ -74,6 +74,7 @@ To access additional compile/export formats, such as ePub, OpenDocument and DocX
 To access compile/export format PDF also install additional packages.
 
     sudo apt install texlive-latex-recommended texlive-fonts-recommended texlive-luatex
+    sudo apt install texlive-xetex   # OPTIONAL - Provides improved unicode support with 'xelatex'
 
 # MANUSKRIPT INSTALLATION
 
