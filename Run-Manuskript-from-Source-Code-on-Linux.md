@@ -71,9 +71,9 @@ To access additional compile/export formats, such as ePub, OpenDocument and DocX
 
     sudo apt install pandoc
 
-To access compile/export format PDF also install _texlive-latex-recommended_.
+To access compile/export format PDF also install additional packages.
 
-    sudo apt install texlive-latex-recommended
+    sudo apt install texlive-latex-recommended texlive-fonts-recommended texlive-luatex
 
 # MANUSKRIPT INSTALLATION
 
