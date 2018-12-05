@@ -14,9 +14,9 @@ Assumptions
 
 ### Version Numbers
 
-- **N-1** is the current production release (e.g., *0.7.0*)
-- **N**   is the upcoming version about to be released (e.g., *0.8.0*)
-- **N+1** is a release at some unknown point in the future (e.g., *0.9.0*)
+- **N-1** is the current production release (e.g., *0.8.0*)
+- **N**   is the upcoming version about to be released (e.g., *0.9.0*)
+- **N+1** is a release at some unknown point in the future (e.g., *0.10.0*)
  
 Steps
 -----
