@@ -40,15 +40,18 @@ Steps
 
 3. NOTIFY TRANSLATION TEAMS OF UPCOMING RELEASE
 
-   _**Need input from @olivierkes as I am unfamiliar with
-   translation process.**_
+   _[Weblate](https://hosted.weblate.org/projects/manuskript/translations/) is based on **develop** branch.  It needs updates **pull**ed to it whenever new translation strings are added._
 
-   - Contact translation members about upcoming release in **1 week**?
+   - Contact _(how???)_ translation members about upcoming release in **1 week**?
 
      _During this week no changes to strings are allowed._  
      _Ideally no changes are made to the source code other than translation updates._
 
    - Incorporate translation updates
+
+     - [Install Weblate client](https://docs.weblate.org/en/weblate-3.1.1/wlc.html#wlc)
+     - [How to fix merge conflicts in translations?](https://docs.weblate.org/en/latest/faq.html#merge)
+     - [Weblate repository **pull** page](https://hosted.weblate.org/projects/manuskript/translations/#repository)
 
 4. PREPARE CHANGELOG
 
