@@ -40,7 +40,7 @@ Steps
 
 3. NOTIFY TRANSLATION TEAMS OF UPCOMING RELEASE
 
-   _[Weblate](https://hosted.weblate.org/projects/manuskript/translations/) is based on **develop** branch.  It needs updates **pull**ed to it whenever new translation strings are added._
+   _[Weblate](https://hosted.weblate.org/projects/manuskript/translations/) is based on GitHub **develop** branch.  It needs updates **pull**ed to it whenever new strings are added for translation._
 
    - Contact _(how???)_ translation members about upcoming release in **1 week**?
 
