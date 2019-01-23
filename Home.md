@@ -33,6 +33,15 @@
 
 * [[Roadmap]]
 
+## Mission Statement
+
+The goal of Manuskript is to ease the task of writing large projects
+by providing facilities to stay organized and track details, while
+also keeping distractions to a minimum.
+
+To maximize flexibility an open and plain text file format is used
+enabling collaboration with third-party tools.
+
 ## Contributing
 
 ### Developing
