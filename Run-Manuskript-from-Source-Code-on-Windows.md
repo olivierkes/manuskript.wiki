@@ -127,7 +127,7 @@ _Note that the above command requires the full directory path to the location in
 
 # Appendix A:  Install Required Software Packages on Windows 7 and Higher
 
-If you are running Windows 7 or higher, you may wish to install more recent software to run Manuskript.  Following are the steps I used to install and run Manuskript on 64-bit Windows 7.
+If you are running Windows 7 or higher, you may wish to install more recent software to run Manuskript.  Following are the steps I used to install the required software packages for Manuskript on 64-bit Windows 7.
 
 1. Download [Python 3.7.2 - **Windows x86 executable installer**](https://www.python.org/downloads/windows/) file.
 
@@ -148,3 +148,5 @@ If you are running Windows 7 or higher, you may wish to install more recent soft
    Open a command prompt as described earlier.
 
        pip install pyqt5 lxml markdown
+
+4. Install Git and Manuskript, and optionally Pandoc as described earlier.
