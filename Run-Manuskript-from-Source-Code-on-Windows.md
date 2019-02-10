@@ -4,7 +4,7 @@ This guide describes the steps for installing and running **Manuskript** from so
 
 The steps include installing all necessary software dependencies.
 
-These steps were developed on 32 bit Windows XP and also tested on 64 bit Windows 7.  The steps should work as is or as a guideline for newer version of Windows.
+These steps were developed on 32 bit Windows XP and also tested on 64 bit Windows 7 (see also Appendix A near bottom).  The steps should work as is or as a guideline for newer version of Windows.
 
 Text based commands in this guide should be run in a command prompt.
 
@@ -125,7 +125,9 @@ Enter the following command in a command prompt, or **Win**+**R** launcher:
 
 _Note that the above command requires the full directory path to the location in which you installed manuskript._
 
-# Appendix A:  Install Required Software Packages on Windows 7 and Higher.
+# Appendix A:  Install Required Software Packages on Windows 7 and Higher
+
+If you are running Windows 7 or higher, you may wish to install more recent software to run Manuskript.  Following are the steps I used to install and run Manuskript on 64-bit Windows 7.
 
 1. Download [Python 3.7.2 - **Windows x86 executable installer**](https://www.python.org/downloads/windows/) file.
 
@@ -143,7 +145,7 @@ _Note that the above command requires the full directory path to the location in
 
 3. Install remaining required software.
 
-   Open a command prompt as descibed earlier.
+   Open a command prompt as described earlier.
 
    Install PyQt5, Lxml, and Markdown using pip.
 
