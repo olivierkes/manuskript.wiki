@@ -131,7 +131,7 @@ If you are running Windows 7 or higher, you may wish to install more recent soft
 
 1. Download [Python 3.7.2 - **Windows x86 executable installer**](https://www.python.org/downloads/windows/) file.
 
-   In Windows Explorer (**Windows Key** + **E**) find `python-3.7.2.exe` in the **Downloads** folder and double-click.
+   In Windows Explorer (**Windows** + **E** keys) find `python-3.7.2.exe` in the **Downloads** folder and double-click.
 
    Be sure to enable "**Add Python to PATH**".
 
