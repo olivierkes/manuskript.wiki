@@ -127,7 +127,7 @@ _Note that the above command requires the full directory path to the location in
 
 # Appendix A:  Install Required Software Packages on Windows 7 and Higher
 
-If you are running Windows 7 or higher, you may wish to install more recent software to run Manuskript.  Following are the steps I used to install the required software packages for Manuskript on 64-bit Windows 7.
+If you are running Windows 7 or higher, you may wish to install more recent software to run Manuskript.  Following are the steps I used to install the required software packages for Manuskript on 64-bit Windows 7 (also tested on Windows 10).
 
 1. Download [Python 3.7.2 - **Windows x86 executable installer**](https://www.python.org/downloads/windows/) file.
 
@@ -137,7 +137,7 @@ If you are running Windows 7 or higher, you may wish to install more recent soft
 
    I chose a custom install with the path `C:\Python37`, and chose **Install for all users**.
 
-   **NOTE**: When I installed Python 3.7.2 on Windows 10 a dialog window at the end indicates that the installation can remove the **MAX_PATH** limit if so desired.  Removing the **MAX_PATH** limit is recommended to avoid [issue #313 - Main program does not load (FileNotFound error) - filename path too long > 260 chars](https://github.com/olivierkes/manuskript/issues/313).
+   **NOTE**: When I installed Python 3.7.2 on Windows 10 a dialog window at the end indicates that the installation can remove the **MAX_PATH** limit if so desired.  This makes a change to your Windows configuration, more specifically the registry.  If you plan to use long chapter and scene names then you might consider disabling the **MAX_PATH** length limit to avoid [issue #313 - Main program does not load (FileNotFound error) - filename path too long > 260 chars](https://github.com/olivierkes/manuskript/issues/313).
 
    ![python3 7 2-install-on-windows10-max-path](https://user-images.githubusercontent.com/10405019/53584612-3a632580-3b41-11e9-9547-3e2214a18caa.png)
 
