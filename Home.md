@@ -46,7 +46,8 @@ enabling collaboration with third-party tools.
 
 ### Developing
 
-* All code changes and Pull Requests should be based on the **develop** branch.
+* All code changes and Pull Requests should be based on the **develop** branch.  
+  Tip:  Add `--console` as last option on command line to use [IPython Jupyter QT Console as a debugging aid](https://github.com/olivierkes/manuskript/pull/513).
 
 ### Translating
 
