@@ -75,7 +75,7 @@ With the Windows PyInstaller package the enchant dictionary files are stored und
    ![manuskript-windows-added-hebrew-dictionary](https://user-images.githubusercontent.com/10405019/34446122-dbd83668-ec95-11e7-996a-91f4426de026.png)
 
 # Mac OS X
-Follow the same process that you did with Windows.
+Follow the same process that is explained in the Windows section.
 
 
 # Troubleshooting
