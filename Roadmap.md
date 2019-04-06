@@ -1,4 +1,4 @@
-## [Issues Identified for 0.8.0 Milestone](https://github.com/olivierkes/manuskript/milestone/7)
+## [Issues Identified for 0.10.0 Milestone](https://github.com/olivierkes/manuskript/milestone/9)
 
 ## [Issues identified for a Future Milestone](https://github.com/olivierkes/manuskript/milestone/3)
 
