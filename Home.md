@@ -16,11 +16,11 @@
 
 ### General
 
-* [[How to start a new project]]
 * [Using Manuskript to Write a Fiction Novel](http://gedakc.users.sourceforge.net/display-doc.php?name=manuskript-novel-writing)
+* [[How to start a new project]]
 * [[Import and Export capabilities]]
+* [[Fullscreen mode|Full-screen-mode]]
 * [[How to keep track of important items]]
-* [[Full-screen-mode]]
 * [[Adding a Spellcheck Language Dictionary|Adding a Spellcheck Language Dictionary to Manuskript]]
 * [[Documentation Snippets]] - Split Scenes
 * See [a list of answered questions](https://github.com/olivierkes/manuskript/issues?utf8=%E2%9C%93&q=+label%3Aquestion+) in the issues tracker
