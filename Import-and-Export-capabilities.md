@@ -23,7 +23,7 @@ As of now, manuskript, can import and export in the following formats:
 | PDF |  :x:   |   |  :white_check_mark: | Pandoc & LaTeX |
 | reST | :white_check_mark:    |  WIP ([#200](https://github.com/olivierkes/manuskript/issues/200)) | :white_check_mark:    | Pandoc |
 | OPML |  :white_check_mark:   | WIP ([#200](https://github.com/olivierkes/manuskript/issues/200))  | :white_check_mark:  | Pandoc |
-| Fountain |  :x:   | What would import look like?  | :x:  | How to export, and to what? |
+| Fountain |  :x:   | What would import look like?  | :x:  | PDF, others? |
 
 [1]: Available if `python3-markdown` installed.
 
