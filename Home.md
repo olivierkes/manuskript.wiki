@@ -19,6 +19,7 @@
 * [Using Manuskript to Write a Fiction Novel](http://gedakc.users.sourceforge.net/display-doc.php?name=manuskript-novel-writing)
 * [[Overview of Manuskript Panes]]
 * [[Overview of Manuskript Right Sidebar]]
+* [[Overview of Manuskript Menu]]
 * [[How to start a new project]]
 * [[Import and Export capabilities]]
 * [[Fullscreen mode|Full-screen-mode]]
