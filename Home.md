@@ -20,6 +20,7 @@
 * [[Overview of Manuskript Panes]]
 * [[Overview of Manuskript Right Sidebar]]
 * [[Overview of Manuskript Menu]]
+* [[Overview of Manuskript Settings]]
 * [[How to start a new project]]
 * [[Import and Export capabilities]]
 * [[Fullscreen mode|Full-screen-mode]]
