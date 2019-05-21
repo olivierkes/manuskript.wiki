@@ -70,3 +70,5 @@ As well as Restore and Delete.
 Please note, Story line is only available in the Editor Pane.
 
 Presents a visual metaphor for plot's progress, a story line. Includes three buttons on the right side. Refresh, Size items, and Toggle, which switches the Story line between Show Plots and Show Characters.
+
+For more information on the Story line, please see "[Story line](https://www.theologeek.ch/manuskript/2016/02/28/story-line/)".
