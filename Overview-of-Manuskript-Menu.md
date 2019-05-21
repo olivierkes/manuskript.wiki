@@ -67,6 +67,8 @@ Please note, many of these functions can also be changed in the [[Settings|Overv
 * Simple
 * Fiction
 
+For more information on Mode, please see "[Writing modes: simple / fiction](https://www.theologeek.ch/manuskript/2016/03/31/writing-modes-simple-fiction/)".
+
 #### Tree
 ##### Icon color
 * Nothing (default)
@@ -141,7 +143,7 @@ Please note, many of these functions can also be changed in the [[Settings|Overv
 
 # Tools
 * Spellcheck
-* [[Frequency Analyzer]]
+* [Frequency Analyzer](https://www.theologeek.ch/manuskript/2016/02/08/frequency-analyzer/)
 * [[Dictionary|Adding a Spellcheck Language Dictionary to Manuskript]]
 
 # Help
