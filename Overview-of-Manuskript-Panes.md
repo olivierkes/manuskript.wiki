@@ -29,7 +29,7 @@ The second area is the "Summary" field, which allows the user to create four pro
 
 The summary field also includes a word count.
 
-Clicking on the Next button will button take the user to the Characters Pane.
+Clicking on the Next button will take the user to the Characters Pane.
 
 # Characters Pane
 The Characters Pane has two main areas.
@@ -53,7 +53,7 @@ Summary and Notes can be filled in however the user chooses.
 
 Detailed info allows the user to create as many items as they like, each with their own Name (Description) and Value. At the bottom are buttons to create and delete items, as well as a search bar with which to filter the list.
 
-Clicking on the Next button will button take the user back to the Summary Pane.
+Clicking on the Next button will take the user back to the Summary Pane.
 
 # Plots Pane
 The Plots Pane has two main areas.
