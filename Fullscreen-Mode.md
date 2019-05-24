@@ -1,9 +1,8 @@
-The full-screen mode allows you to work in a distraction-free environment.
+The Fullscreen Mode allows you to work in a distraction-free environment.
 
 ![image](https://user-images.githubusercontent.com/1192933/32591806-3ab347a0-c521-11e7-9e8a-5e238726320c.png)
 
-
-# Starting and leaving full-screen mode
+# Starting and leaving Fullscreen Mode
 
 To **start** full-screen mode, open a text item, and either press the `F11` key or click on the icon with two-arrows in the bottom-right: ![image](https://user-images.githubusercontent.com/1192933/32591882-9b7d73ee-c521-11e7-8b69-4a4ae1a23984.png).
 
