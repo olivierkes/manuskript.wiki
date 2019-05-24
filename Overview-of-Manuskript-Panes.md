@@ -138,3 +138,9 @@ For information on the Outline Pane, see "[Using Manuskript to Write a Fiction N
 
 # Editor
 For information on the Editor Pane, see "[Using Manuskript to Write a Fiction Novel](http://gedakc.users.sourceforge.net/display-doc.php?name=manuskript-novel-writing)".
+
+The Manuskript editor currently highlights the following Markdown variants:
+
+* Markdown
+* MultiMarkdown
+* CriticMarkup
