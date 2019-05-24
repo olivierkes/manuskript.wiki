@@ -40,4 +40,4 @@ Undo                    |Ctrl+Z          |
 Redo                    |Ctrl+Y          |
 Select All              |Ctrl+A          |
 Insert reference        |Ctrl+Space      |
-Full Screen Mode        |F11             |
+Fullscreen Mode         |F11             |
