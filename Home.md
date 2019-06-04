@@ -17,6 +17,7 @@
 * [How to Use Manuskript to Write a Fiction Novel](http://gedakc.users.sourceforge.net/display-doc.php?name=manuskript-novel-writing)
 * [[How to keep track of important items]]
 * [[How to Add a Spellcheck Language Dictionary|Adding a Spellcheck Language Dictionary to Manuskript]]
+* [[How to Add Images to a Project]]
 * [[How to run manuskript globally, from anywhere]] (Linux)
 
 ## Overview
