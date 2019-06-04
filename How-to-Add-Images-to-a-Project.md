@@ -1,5 +1,3 @@
-## How to Add Images to Manuskript Project
-
 To reference images with current versions of Manuskript be sure to store the images outside of the project file(s) and directories.
 
 One option is to store the images in a directory at the same level as the `project.msk` file.  For example:
