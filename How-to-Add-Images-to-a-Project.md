@@ -59,3 +59,5 @@ On a web server this might look like:
 |
 +-- myproject.html
 ```
+
+See also [Issue #22](https://github.com/olivierkes/manuskript/issues/22).
