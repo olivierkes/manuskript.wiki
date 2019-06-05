@@ -2,6 +2,8 @@ To reference images with current versions of Manuskript be sure to store the ima
 
     ![title](url)
 
+See [absolute path URL examples](https://github.com/olivierkes/manuskript/issues/22#issuecomment-351722242).
+
 One option is to store the images in a directory at the same level as the `project.msk` file.  For example:
 
 - Create an `images` folder at the same directory level as the `project.msk` file
