@@ -41,6 +41,17 @@ To maximize flexibility an open and plain text file format is used enabling coll
 
 For future plans, see the [[Roadmap]].
 
+# Known Issues (Upcoming 0.10.0 release)
+
+## Qt 5.5.1 (Ubuntu 16.04 with end-of-life April 2021)
+- Compile/export will silently overwrite existing file
+
+## Qt 5.11.x to 5.12.x
+- Import will cause crash
+
+## PyQt 5.13.0
+- Built with a broken OpenSSL library on Windows x64
+
 # Contributing
 
 ## Developing
