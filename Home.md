@@ -58,8 +58,10 @@ For future plans, see the [[Roadmap]].
 
 * All code changes and Pull Requests should be based on the **develop** branch.
 * Tip:  Add `--console` as last option on command line to use [IPython Jupyter QT Console as a debugging aid](https://github.com/olivierkes/manuskript/pull/513).
-* _**DRAFT SUPPORT STATEMENT** - Subject to change_  
-  We _try_ to ensure that Manuskript will run on the currently supported versions of several major GNU/Linux distributions, in addition to commercially supported versions of Microsoft Windows and Apple macOS X.  Operating Systems we often use in our testing include: [Debian](https://en.wikipedia.org/wiki/Debian), [Fedora](https://en.wikipedia.org/wiki/Fedora_%28operating_system%29), [Ubuntu](https://en.wikipedia.org/wiki/Ubuntu), and [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows).
+* _**DRAFT**_  
+  We _try_ to ensure that Manuskript will run on several currently supported versions of GNU/Linux distributions, in addition to commercially supported versions of Microsoft Windows and Apple macOS X.  
+  Operating Systems we often use in our testing include: [Debian](https://en.wikipedia.org/wiki/Debian), [Fedora](https://en.wikipedia.org/wiki/Fedora_%28operating_system%29), [Ubuntu](https://en.wikipedia.org/wiki/Ubuntu), and [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows).  
+  No promise of support is provided.  See also [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.en.html).
 
 ## Translating
 
