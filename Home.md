@@ -33,14 +33,6 @@
 * [[Documentation Snippets]]
 * [[Import and Export capabilities]]
 
-# Mission Statement
-
-The goal of Manuskript is to ease the task of writing large projects by providing facilities to stay organized and track details, while also keeping distractions to a minimum.
-
-To maximize flexibility an open and plain text file format is used enabling collaboration with third-party tools.
-
-For future plans, see the [[Roadmap]].
-
 # Known Issues (Upcoming 0.10.0 release)
 
 ## Qt 5.5.1 (Ubuntu 16.04 with end-of-life April 2021)
@@ -52,6 +44,14 @@ For future plans, see the [[Roadmap]].
 ## PyQt 5.13.0
 - Windows x64 PyQt 5.13.0 package was built with a broken OpenSSL library ([Qt 5.13.0 Known Issues](https://wiki.qt.io/Qt_5.13.0_Known_Issues))  
   _Does this adversely impact running Manuskript on Windows x64?_
+
+# Mission Statement
+
+The goal of Manuskript is to ease the task of writing large projects by providing facilities to stay organized and track details, while also keeping distractions to a minimum.
+
+To maximize flexibility an open and plain text file format is used enabling collaboration with third-party tools.
+
+For future plans, see the [[Roadmap]].
 
 # Contributing
 
