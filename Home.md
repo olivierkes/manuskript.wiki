@@ -33,7 +33,9 @@
 * [[Documentation Snippets]]
 * [[Import and Export capabilities]]
 
-# Known Issues (Upcoming 0.10.0 release)
+# Known Issues
+
+Following are some known issues with the upcoming 0.10.0 release.
 
 ## Qt 5.5.1 (Ubuntu 16.04 with end-of-life April 2021)
 - Compile/export will silently overwrite existing file ([PR #613](https://github.com/olivierkes/manuskript/pull/613))
