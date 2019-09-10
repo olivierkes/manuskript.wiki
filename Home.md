@@ -18,6 +18,7 @@
 * [[How to keep track of important items]]
 * [[How to Add a Spellcheck Language Dictionary|Adding a Spellcheck Language Dictionary to Manuskript]]
 * [[How to Add Images to a Project]]
+* [[How to Enable Dark Theme]]
 * [[How to run manuskript globally, from anywhere]] (Linux)
 
 ## Overview
