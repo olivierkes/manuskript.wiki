@@ -16,3 +16,6 @@ Manuskript does not come with any **dark themes**, but can use **dark themes** p
 
 _To be done._  
 For now see [PR #630 - Basic dark theme support (Windows 10)](https://github.com/olivierkes/manuskript/pull/630).
+
+## Reference
+- [Issue #388 - [Feature request] Night mode/dark mode](https://github.com/olivierkes/manuskript/issues/388)
