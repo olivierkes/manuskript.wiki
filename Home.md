@@ -57,7 +57,7 @@ Following are some known issues with the upcoming 0.10.0 release.
 
 # Mission Statement
 
-The goal of Manuskript is to ease the task of writing large projects by providing facilities to stay organized and track details, while also keeping distractions to a minimum.
+The goal of Manuskript is to ease the task of writing large projects by providing facilities to stay organized and track details, while also keeping distractions to a minimum.  Functionality is to be provided by [Free Software](https://www.gnu.org/philosophy/free-sw.html) only.
 
 To maximize flexibility an open and plain text file format is used enabling collaboration with third-party tools.
 
