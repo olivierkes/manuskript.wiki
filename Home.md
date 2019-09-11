@@ -33,6 +33,7 @@
 * [[Fullscreen mode]]
 * [[Documentation Snippets]]
 * [[Import and Export capabilities]]
+* [[Configuration Settings Storage Locations]]
 
 # Known Issues
 
