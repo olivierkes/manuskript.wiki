@@ -61,8 +61,6 @@ The goal of Manuskript is to ease the task of writing large projects by providin
 
 To maximize flexibility an open and plain text file format is used enabling collaboration with third-party tools.
 
-For future plans, see the [[Roadmap]].
-
 # Contributing
 
 ## Developing
@@ -73,6 +71,7 @@ For future plans, see the [[Roadmap]].
   We _try_ to ensure that Manuskript will run on several currently supported versions of GNU/Linux distributions, in addition to commercially supported versions of Microsoft Windows and Apple macOS X.  
   Operating Systems we often use in our testing include: [Debian](https://en.wikipedia.org/wiki/Debian), [Fedora](https://en.wikipedia.org/wiki/Fedora_%28operating_system%29), [Ubuntu](https://en.wikipedia.org/wiki/Ubuntu), and [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows).  
   No promise of support is provided.  See also [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.en.html).
+* [[Roadmap]] contains some potential future plans.
 
 ## Translating
 
