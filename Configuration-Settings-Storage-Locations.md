@@ -1,7 +1,5 @@
 To the best of my knowledge the configuration settings for Manuskript are stored in the following locations.
 
-On GNU/Linux and Windows I have tried deleting these files / registry hive locations and by doing so I was able to reset Manuskript back to the default settings on the next startup of Manuskript.
-
 ## GNU/Linux
 
 Files:
@@ -24,3 +22,7 @@ See also [issue #314](https://github.com/olivierkes/manuskript/issues/314).
 
 Registry Hive:
 - HKEY_CURRENT_USER/Software/manuskript/manuskript
+
+## Reset Settings to Default
+
+On GNU/Linux and Windows I have tried deleting these files / registry hive locations and by doing so I was able to reset Manuskript back to the default settings on the next startup of Manuskript.
