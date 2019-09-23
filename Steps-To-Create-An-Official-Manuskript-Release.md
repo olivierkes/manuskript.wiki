@@ -59,6 +59,7 @@ Steps
 
          git checkout develop
          github_changelog_generator -u olivierkes -p manuskript \
+           --exclude-labels question,duplicate,invalid,wontfix,discussion \
            --token {MyChangelogGithubToken}
 
    - Edit `CHANGELOG.md` to adjust for release number.
