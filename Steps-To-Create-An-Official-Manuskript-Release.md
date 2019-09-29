@@ -47,13 +47,13 @@ Steps
      _During this week no changes to strings are allowed._  
      _Ideally no changes are made to the source code other than translation updates._
 
-   - Incorporate translation updates
+4. INCORPORATE TRANSLATION UPDATES
 
-     - [Install Weblate client](https://docs.weblate.org/en/weblate-3.1.1/wlc.html#wlc)
-     - [How to fix merge conflicts in translations?](https://docs.weblate.org/en/latest/faq.html#merge)
-     - [Weblate repository **pull** page](https://hosted.weblate.org/projects/manuskript/translations/#repository)
+   - [Install Weblate client](https://docs.weblate.org/en/weblate-3.1.1/wlc.html#wlc)
+   - [How to fix merge conflicts in translations?](https://docs.weblate.org/en/latest/faq.html#merge)
+   - [Weblate repository **pull** page](https://hosted.weblate.org/projects/manuskript/translations/#repository)
 
-4. PREPARE CHANGELOG
+5. PREPARE CHANGELOG
 
    - Generate changelog.
 
@@ -64,7 +64,7 @@ Steps
 
    - Edit `CHANGELOG.md` to adjust for release number.
 
-5. PREPARE SOURCE CODE FOR PRODUCTION RELEASE
+6. PREPARE SOURCE CODE FOR PRODUCTION RELEASE
 
    - Update `manuskript/version.py` version number for production release
 
@@ -86,7 +86,7 @@ Steps
 
    - Wait for Travis Continuous Integration builds/tests to complete
 
-6. ADD DEVELOPMENT CHANGES TO MASTER BRANCH FOR OFFICIAL RELEASE
+7. ADD DEVELOPMENT CHANGES TO MASTER BRANCH FOR OFFICIAL RELEASE
 
    - Merge develop branch into master branch.
 
@@ -108,7 +108,7 @@ Steps
 
    - Note that the automatic build of the macOS X package appears to automatically publish the [release for **N**](https://github.com/olivierkes/manuskript/releases).
 
-7. PREPARE RELEASE PACKAGES
+8. PREPARE RELEASE PACKAGES
 
    - GNU/Linux
      - **.deb** - Manually create with `./package/create_deb.sh` script (See [Package Manuskript for Linux with dpkg](https://github.com/olivierkes/manuskript/wiki/Package-Manuskript-for-Linux-with-dpkg))
@@ -120,14 +120,13 @@ Steps
    - Windows
        - Manually create with [Package Manuskript for Windows with PyInstaller](https://github.com/olivierkes/manuskript/wiki/Package-Manuskript-for-Windows-with-PyInstaller)
 
-8. UPLOAD RELEASE PACKAGES
+9. UPLOAD RELEASE PACKAGES
 
    - Ensure all packages are uploaded to release area whether
      automatically or manually created.
 
-9. UPDATE PROJECT WEB SITE
+10. UPDATE PROJECT WEB SITE
 
-   - Update [Download](http://www.theologeek.ch/manuskript/download/) page
+    - Update [Download](http://www.theologeek.ch/manuskript/download/) page
 
-   - Announce new release on http://www.theologeek.ch/manuskript/
-
+    - Announce new release on http://www.theologeek.ch/manuskript/
