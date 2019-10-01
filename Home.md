@@ -88,7 +88,7 @@ To maximize flexibility an open and plain text file format is used enabling coll
 * [[Bundle manuskript for OS X with Platypus]]
 * [[Package Manuskript for Linux with Stdeb]] - **NOTE: _Does Not Work_**
 * [[[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)|[Packaging]-Generate-Windows-binaries-with-pyInstaller-(HowTo)]] - **NOTE: _Older HowTo_**
-* [[Creating manuskript binary for Android and IOS]] - **_Help Wanted_**
+* [[Creating manuskript binary for Android and IOS]] - **NOTE: _Incomplete_**
 
 ## Releasing Official Version
 
