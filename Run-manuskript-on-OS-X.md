@@ -52,6 +52,10 @@ Run manuskript and be glad:
 
     ./manuskript/bin/manuskript
 
+If it does not run due to "No module named 'PyQt5'", install it from pip3 
+
+    pip3 install PyQt5
+
 
 ## Optional: manuskript's test version
 
