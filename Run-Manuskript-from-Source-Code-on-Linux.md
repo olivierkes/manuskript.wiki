@@ -44,7 +44,7 @@ On openSUSE I was able to run **manuskript** but unable to find appropriate pack
 
 **Gentoo**:
 
-    sudo emerge -va dev-python/PyQt5
+    sudo emerge -va dev-python/lxml dev-python/PyQt5
 
 ## Install Optional Dependencies
 
