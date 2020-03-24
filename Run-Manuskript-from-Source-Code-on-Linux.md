@@ -42,6 +42,10 @@ Manuskript is written in Python (v3) programming language and uses the cross-pla
 
 On openSUSE I was able to run **manuskript** but unable to find appropriate packages for _python3-pyqt5.webkit_ and _zlib1g_.
 
+**Gentoo**:
+
+    sudo emerge -va dev-python/PyQt5
+
 ## Install Optional Dependencies
 
 ### PyEnchant
