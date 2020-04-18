@@ -12,6 +12,17 @@ Manuskript does not come with any **dark themes**, but can use **dark themes** p
 9. Choose **Restore defaults** to set text editor settings to chosen theme.
 10. Close _Settings_ window
 
+## Gnome Desktop on Ubuntu Linux
+1. Close Manuskript
+2. From a terminal, run `sudo apt-get install adwaita-qt`
+3. Start Manuskript and open a project
+4. Open **Edit -> Settings -> General**, and under "style" select "Adwaita-dark"
+5. Select **Edit -> Settings -> General -> Views -> Text Editor**
+6. Choose **Restore defaults** to set text editor settings to chosen theme.
+7. Close _Settings_ window
+
+Note that some text may be unreadable. This can be mostly mitigated by setting all the "Text Color" options in the **Edit -> Settings -> General -> Views** window to "Nothing". 
+
 ## Windows 10
 
 1. Close Manuskript
