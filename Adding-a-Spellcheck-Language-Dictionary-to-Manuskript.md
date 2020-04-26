@@ -1,4 +1,4 @@
-The spellcheck feature of manuskript is provided by the [PyEnchant](https://pythonhosted.org/pyenchant/) package.  Additional language dictionaries can be added to Manuskript to enable spell check to work with other languages.
+The spellcheck feature of manuskript is provided by the [PyEnchant](https://pyenchant.github.io/pyenchant/) package.  Additional language dictionaries can be added to Manuskript to enable spell check to work with other languages.
 
 Following are instructions to add dictionaries based on which Operating System you use.
 
