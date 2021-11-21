@@ -29,6 +29,8 @@ Homebrew is a package manager for OS X.
 
     pip3 install lxml
 
+If you use a newer Mac with the M1 ARM architecture, please make sure to tell `pip3` to install the correct packages (see issue [966](https://github.com/olivierkes/manuskript/issues/966)).
+
 ## Optional dependencies:
 
 ### PyEnchant
