@@ -20,7 +20,7 @@
 * [[How to Add Images to a Project]]
 * [[How to Enable Dark Theme]]
 * [[How to run manuskript globally, from anywhere]] (Linux)
-* [[How to Export with Manuskript and Post Process with Calibre]](https://docs.google.com/document/d/19_rnzAK7ChO6vHjaYedflI2qHFALCo7DfMlN4yi-lxU/edit?usp=sharing)
+* [How to Export with Manuskript and Post Process with Calibre](https://docs.google.com/document/d/19_rnzAK7ChO6vHjaYedflI2qHFALCo7DfMlN4yi-lxU/edit?usp=sharing)
 
 ## Overview
 * [[Overview of Manuskript Panes]]
