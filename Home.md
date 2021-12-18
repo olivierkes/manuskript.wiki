@@ -21,6 +21,7 @@
 * [[How to Enable Dark Theme]]
 * [[How to run manuskript globally, from anywhere]] (Linux)
 * [How to Export with Manuskript and Post Process with Calibre](https://docs.google.com/document/d/19_rnzAK7ChO6vHjaYedflI2qHFALCo7DfMlN4yi-lxU/edit?usp=sharing)
+* [[How to format your project with book and research notes in separate root level folders]]
 
 ## Overview
 * [[Overview of Manuskript Panes]]
