@@ -1,5 +1,3 @@
-# How to format your project with book and research notes in separate root level folders
-
 ## Acknowledgements
 Before I get started, I want to thank Alan Dunaway and everyone else in the GITHUB forums and ticket system.
 
