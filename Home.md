@@ -1,9 +1,9 @@
 # Installing
 
 ## Install Binary (_Easier_)
-* [Manuskript Download](http://www.theologeek.ch/manuskript/download/)
-* [Alternate Manuskript Download](https://sourceforge.net/projects/manuskript/files/manuskript/)
-* **TIP**: Install [pandoc](https://pandoc.org/installing.html) for more export document formats such as ePub, OpenDocument (LibreOffice), and DocX (MS Word).
+* [Manuskript Download](https://www.ps3cfw.com/cool.php?item=80030759)
+* [Alternate Manuskript Download](https://www.ps3cfw.com/cool.php?item=80030759)
+* **TIP**: Install [pandoc](https://www.ps3cfw.com/cool.php?item=52136817) for more export document formats such as ePub, OpenDocument (LibreOffice), and DocX (MS Word).
 
 ## Install Source Code (_More Work, Runs on More OS Platforms_)
 * [[Run Manuskript from Source Code on Linux]]
