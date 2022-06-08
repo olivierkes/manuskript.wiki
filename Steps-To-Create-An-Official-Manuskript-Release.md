@@ -68,12 +68,14 @@ Steps
 
    - Update `manuskript/version.py` version number for production release
 
+   - Add the new release to `resources/ch.theologeek.Manuskript.appdata.xml`
+
    - Test that manuskript can start and open a project
 
    - Commit `manuskript/version.py` and `CHANGELOG.md`
 
          git status
-         git add manuskript/version.py CHANGELOG.md
+         git add manuskript/version.py resources/ch.theologeek.Manuskript.appdata.xml CHANGELOG.md
          git commit -m "==========   manuskript-x.y.z   =========="
 
    - Check git tree
