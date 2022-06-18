@@ -84,6 +84,7 @@ To maximize flexibility an open and plain text file format is used enabling coll
 * [[Package Manuskript for Linux with dpkg]] --> .deb
 * [[Package Manuskript for Linux with rpm]] --> .rpm
 * [[Package Manuskript for Linux with PyInstaller]] (Notes for linux packagers: [[removable files|Notes for linux packagers: removable files]])
+* [[Package Manuskript for Windows with wine]] (from Linux)
 * [[Package Manuskript for Windows with PyInstaller]]
 * [[Package Manuskript for OS X with PyInstaller|Package manuskript for OS X]]
 * [[Bundle manuskript for OS X with Platypus]]
