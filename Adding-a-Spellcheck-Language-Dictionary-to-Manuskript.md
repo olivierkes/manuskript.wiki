@@ -1,9 +1,12 @@
+
 The spellcheck feature of manuskript is provided by the [PyEnchant](https://pyenchant.github.io/pyenchant/) package.  Additional language dictionaries can be added to Manuskript to enable spell check to work with other languages.
 
 Following are instructions to add dictionaries based on which Operating System you use.
 
 
 # GNU/Linux
+
+**Note: At the moment, you cannot add additional language dictionaries to the Flatpak or Snap releases**
 
 Identify the language code and install the dictionary package.
 
@@ -56,13 +59,13 @@ These instructions assume you are using the Windows binary package which is buil
 
 ![manuskript-windows-default-dictionaries](https://user-images.githubusercontent.com/10405019/34446110-cc639024-ec95-11e7-94b1-bb1685b7f5e6.png)
 
-With the Windows PyInstaller package the enchant dictionary files are stored under the "`manuskript/enchant/data/mingw32/share/enchant/hunspell/`" directory.  The dictionary files have a pair of names:  `*.aff` and `*.dic`
+With the Windows PyInstaller package, the enchant dictionary files are stored under the "`manuskript/enchant/data/mingw32/share/enchant/hunspell/`" directory.  The dictionary files have a pair of names:  `*.aff` and `*.dic`
 
 1. Locate the desired language at the following link:  [LibreOffice dictionaries](https://cgit.freedesktop.org/libreoffice/dictionaries/tree/).
 
 2. Download the two files `*.aff` and `*.dic` for the desired language.
 
-   For example for Hebrew there is the [he_IL](https://cgit.freedesktop.org/libreoffice/dictionaries/tree/he_IL) directory which contains the `he_IL.aff` and `he_IL.dic` files.
+   For example, for Hebrew there is the [he_IL](https://cgit.freedesktop.org/libreoffice/dictionaries/tree/he_IL) directory which contains the `he_IL.aff` and `he_IL.dic` files.
 
    Be sure to download the *raw* or *plain* content of the file.  With a web browser right-click on *plain* and choose **Save link as** or **Save target as**.
   
@@ -95,13 +98,13 @@ Language tool is a powerful open source grammar checker. Manuskript uses the pyt
 ## Installing
 
 
-At the moment there isn't any way to add language tool to the binaries.(Windows exe, Mac binary, flatpak, and snap) If you are using source or installed manuskript using your linux distribution's package manager(or the offered up to date packages), it should be easy.
+At the moment there isn't any way to add LanguageTool to the binaries.(Windows exe, Mac binary, flatpak, and snap) If you are using source or installed manuskript using your linux distribution's package manager(or the offered up-to-date packages), it should be easy.
 
 Open your terminal and run:
 
 `pip install language-tool-python`
 
 
-If this runs errors, check if pip has a different way to install packages on your system. Or if you are in Linux, some distributions don't come with pip installed.
+If this runs errors, check if pip has a different way to install packages on your system. Or if you are on Linux, some distributions don't come with pip installed.
 
-Once pip reports the package installed, close all instances of manuskript and run manuskript. It will take awhile to launch because language-tool-python is downloading the language tool package. When the start up windows appears, the installation is successful. You can select language-tool from the dictionary pane as it says above.
+Once pip reports the package installed, close all instances of manuskript and run manuskript. It will take a while to launch because language-tool-python is downloading the language tool package. When the start-up window appears, the installation is successful. You can select LanguageTool from the dictionary pane as it says above.
