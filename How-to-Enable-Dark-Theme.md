@@ -23,6 +23,16 @@ Manuskript does not come with any **dark themes**, but can use **dark themes** p
 
 Note that some text may be unreadable. This can be mostly mitigated by setting all the "Text Color" options in the **Edit -> Settings -> General -> Views** window to "Nothing". 
 
+## General Desktop Environments on GNU/Linux
+1. Close Manuskript
+2. Install the `qt5ct` package
+3. Set the `QT_QPA_PLATFORMTHEME` environment variable to `qt5ct` (you may need to restart your desktop environment for it to apply)
+4. In qt5ct choose the **darker** scheme in **Palette** or customize your color scheme, apply
+5. Start Manuskript and open a project
+6. Select **Edit -> Settings -> General -> Views -> Text Editor**
+7. Choose **Restore defaults** to set text editor settings to chosen theme.
+8. Close _Settings_ window
+
 ## Windows 10
 
 1. Close Manuskript
