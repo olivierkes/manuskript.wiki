@@ -3,10 +3,10 @@ A guide on how to process your Manuskript project(book) into a proper E-Book. He
 
 # What you Need
 First, the requirements for this are:
-Manuskript app, you can download it here. Even though, if you are reading this, you may already be using it.
-Finished Manuskript project, if you are reading this, you may have it finished already.
-Calibre E-Book Manager. Calibre is a free app to manage, process files into ebook form and convert files between devices. Download at [Calibre Website](https://calibre-ebook.com/).
-Pandoc Format Converter. Manuskript requires this to convert your project to formats beyond its scope of work. Download at its [official website](https://pandoc.org/).
+* Manuskript app, you can download it here. Even though, if you are reading this, you may already be using it.
+* Finished Manuskript project, if you are reading this, you may have it finished already.
+* Calibre E-Book Manager. Calibre is a free app to manage, process files into ebook form and convert files between devices. Download at [Calibre Website](https://calibre-ebook.com/).
+* Pandoc Format Converter. Manuskript requires this to convert your project to formats beyond its scope of work. Download at its [official website](https://pandoc.org/).
 
 # Understanding Manuskript and Pandoc Exports
 First, let's understand what formats Manuskript can export to:
