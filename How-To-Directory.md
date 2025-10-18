@@ -5,7 +5,7 @@ _The following topics might be able to help you along._
 
 * [[How to start a new project]]
 
-* [How to Use Manuskript to Write a Fiction Novel](http://gedakc.users.sourceforge.net/display-doc.php?name=manuskript-novel-writing)
+* [How to Use Manuskript to Write a Fiction Novel](https://cgcrumbs.com/display-doc.php?name=manuskript-novel-writing)
 
 * [[How to keep track of important items]]
 
